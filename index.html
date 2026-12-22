@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>S/GNAL FESTIVAL — 訊號電子音樂祭 | BEYOND SOUND. BEYOND FREQUENCY.</title>
+  <meta name="description"
+    content="S/GNAL FESTIVAL (訊號電子音樂祭) — BEYOND SOUND. BEYOND FREQUENCY. An international electronic music, digital art, and spatial culture brand." />
+  <meta name="theme-color" content="#1647FF" />
+  <link rel="icon" type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%23080E26'/%3E%3Cpath d='M20 80L80 20' stroke='%231647FF' stroke-width='12'/%3E%3Ccircle cx='28' cy='28' r='10' fill='%23E9EBF0'/%3E%3Ccircle cx='72' cy='72' r='10' fill='%231647FF'/%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Anton&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;700&family=Noto+Sans+TC:wght@400;500;700;900&family=Noto+Serif+TC:wght@400;700&family=Syne:wght@600;700;800&display=swap"
+    rel="stylesheet" />
+  <script defer src="./assets/motion.js"></script>
+  <script defer src="./assets/chrome.js"></script>
+  <script defer src="./assets/three.js"></script>
+  <script>if(location.protocol==="file:")document.write('<script defer src="./assets/local-textures.js"><\/script>');</script>
+  <script defer src="./assets/main.js"></script>
+  <script defer src="./assets/audio-player.js"></script>
+  <link rel="stylesheet" href="./assets/chrome-DRG893eW.css">
+  <link rel="stylesheet" href="./assets/main-D12Hbl60.css">
+  <link rel="stylesheet" href="./assets/audio-player.css">
+</head>
+
+<body>
+  <div class="risograph-grain" aria-hidden="true"></div>
+
+  <div class="exhibit-cursor" id="exhibitCursor" aria-hidden="true">
+    <span class="cursor-reticle"></span>
+    <span class="cursor-label" id="cursorLabel"></span>
+  </div>
+
+  <!-- Preloader: Carrier Lock -->
+  <div class="preloader" id="preloader" role="status" aria-label="Calibrating S/GNAL FESTIVAL">
+    <div class="preloader-curtain preloader-curtain--left"></div>
+    <div class="preloader-curtain preloader-curtain--right"></div>
+    <div class="preloader-core">
+      <div class="preloader-meta">
+        <span>CARRIER LOCK // 440.0 HZ // EDITION 04</span>
+        <span id="preloaderPercent">000%</span>
+      </div>
+      <div class="preloader-bar">
+        <div class="preloader-bar-fill" id="preloaderBar"></div>
+      </div>
+      <div class="preloader-title">
+        <span>S/GNAL FESTIVAL</span>
+        <span class="preloader-zh">訊號電子音樂祭</span>
+      </div>
+      <div class="preloader-sub">BEYOND SOUND. BEYOND FREQUENCY. — TAIPEI PORT ZONE 07</div>
+    </div>
+  </div>
+
+  <div class="page-curtain" id="pageCurtain" aria-hidden="true">
+    <span class="page-curtain-code">TUNING SIGNAL //</span>
+    <span class="font-display" style="font-size:1.4rem;">S/GNAL FESTIVAL</span>
+  </div>
+
+  <header class="site-chrome" id="siteChrome"></header>
+
+  <div class="arch-grid-overlay" id="archGridOverlay" aria-hidden="true">
+    <div class="arch-grid-cols">
+      <span></span><span></span><span></span><span></span>
+      <span></span><span></span><span></span><span></span>
+      <span></span><span></span><span></span><span></span>
+    </div>
+  </div>
+
+  <nav class="nav-overlay" id="navOverlay" aria-label="Global Festival Navigation" hidden>
+    <div class="nav-overlay-inner">
+      <div class="nav-overlay-header">
+        <span>S/GNAL FESTIVAL // DIRECTORY INDEX</span>
+        <button type="button" class="nav-close-btn" id="navCloseBtn" data-cursor="CLOSE">CLOSE [ESC]</button>
+      </div>
+      <ol class="nav-room-list" id="navRoomList"></ol>
+      <div class="nav-overlay-footer">
+        <span>EDITION 04: 2026.11.13 — 11.15 // TAIPEI PORT ZONE 07</span>
+        <span>BEYOND SOUND. BEYOND FREQUENCY.</span>
+      </div>
+    </div>
+  </nav>
+
+  <aside class="room-rail" id="roomRail" aria-label="Home Section Progress Rail"></aside>
+
+  <main id="exhibitionMain">
+    <section id="entrance" class="exhibit-section section-entrance" data-room-index="00" data-room-name="SIGNAL POSTER"></section>
+    <section id="signal-space" class="exhibit-section section-prologue" data-room-index="01" data-room-name="ENTER THE SIGNAL"></section>
+    <section id="manifesto" class="exhibit-section section-identity" data-room-index="02" data-room-name="MANIFESTO"></section>
+    <section id="lineup" class="exhibit-section section-influences" data-room-index="03" data-room-name="LINEUP 04"></section>
+    <section id="experiences" class="exhibit-section section-creations" data-room-index="04" data-room-name="INSTALLATIONS"></section>
+    <section id="portal" class="exhibit-section" data-room-index="05" data-room-name="TRANSMISSION"></section>
+  </main>
+
+  <footer class="global-footer" id="globalFooter"></footer>
+
+  <div class="cart-drawer" id="cartDrawer" hidden></div>
+
+  <div class="exhibit-modal" id="exhibitModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+    <div class="exhibit-modal-backdrop" id="modalBackdrop"></div>
+    <div class="exhibit-modal-panel" id="modalPanel"></div>
+  </div>
+
+<script>setTimeout(function(){var p=document.getElementById("preloader");if(p){p.remove();document.body.classList.remove("is-loading")}},7000);</script>
+</body>
+
+</html>

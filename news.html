@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>01 // NEWS — S/GNAL FESTIVAL 訊號電子音樂祭</title>
+  <meta name="description" content="Latest dispatches, lineup announcements, art collaborations, and editorial features from S/GNAL FESTIVAL." />
+  <meta name="theme-color" content="#1647FF" />
+  <link rel="icon" type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%23080E26'/%3E%3Cpath d='M20 80L80 20' stroke='%231647FF' stroke-width='12'/%3E%3Ccircle cx='28' cy='28' r='10' fill='%23E9EBF0'/%3E%3Ccircle cx='72' cy='72' r='10' fill='%231647FF'/%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Anton&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;700&family=Noto+Sans+TC:wght@400;500;700;900&family=Noto+Serif+TC:wght@400;700&family=Syne:wght@600;700;800&display=swap"
+    rel="stylesheet" />
+  <script defer src="./assets/motion.js"></script>
+  <script defer src="./assets/chrome.js"></script>
+  <script defer src="./assets/pageBoot.js"></script>
+  <script defer src="./assets/news.js"></script>
+  <script defer src="./assets/audio-player.js"></script>
+  <link rel="stylesheet" href="./assets/chrome-DRG893eW.css">
+  <link rel="stylesheet" href="./assets/pageBoot-0BAl8zxP.css">
+  <link rel="stylesheet" href="./assets/audio-player.css">
+</head>
+
+<body>
+  <div class="risograph-grain" aria-hidden="true"></div>
+  <div class="exhibit-cursor" id="exhibitCursor" aria-hidden="true">
+    <span class="cursor-reticle"></span>
+    <span class="cursor-label" id="cursorLabel"></span>
+  </div>
+  <div class="page-curtain" id="pageCurtain" aria-hidden="true">
+    <span class="page-curtain-code">TUNING SIGNAL //</span>
+    <span class="font-display" style="font-size:1.4rem;">S/GNAL FESTIVAL</span>
+  </div>
+
+  <header class="site-chrome" id="siteChrome"></header>
+  <div class="arch-grid-overlay" id="archGridOverlay" aria-hidden="true">
+    <div class="arch-grid-cols"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
+  </div>
+  <nav class="nav-overlay" id="navOverlay" aria-label="Global Festival Navigation" hidden>
+    <div class="nav-overlay-inner">
+      <div class="nav-overlay-header">
+        <span>S/GNAL FESTIVAL // DIRECTORY INDEX</span>
+        <button type="button" class="nav-close-btn" id="navCloseBtn" data-cursor="CLOSE">CLOSE [ESC]</button>
+      </div>
+      <ol class="nav-room-list" id="navRoomList"></ol>
+      <div class="nav-overlay-footer"><span>EDITION 04 // TAIPEI PORT ZONE 07</span><span>BEYOND SOUND. BEYOND FREQUENCY.</span></div>
+    </div>
+  </nav>
+
+  <main class="subpage-main">
+    <section class="page-hero page-hero--dark">
+      <div class="page-hero-grid">
+        <div class="js-page-hero-reveal">
+          <div class="page-hero-kicker">01 // SIGNAL JOURNAL & DISPATCHES</div>
+          <h1 class="page-hero-title">NEWSROOM</h1>
+          <div class="page-hero-zh">最新消息與文化專題報導</div>
+        </div>
+        <div class="page-hero-meta js-page-hero-reveal">
+          <p>收錄 S/GNAL FESTIVAL 年度演出陣容公告、跨國藝術合作計畫、孔版印刷出版與空間聲響實驗室最新動態。</p>
+          <span class="font-mono" id="newsCountLabel" style="color:var(--signal-blue);">LOADING DISPATCHES...</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="page-section">
+      <div class="news-toolbar">
+        <div class="filter-pills" id="newsFilterBar" role="group" aria-label="Filter News Categories"></div>
+        <div class="search-input-wrap">
+          <input type="search" id="newsSearchInput" placeholder="SEARCH KEYWORD / 關鍵字搜尋..." aria-label="Search dispatches" />
+        </div>
+      </div>
+      <div class="news-editorial-grid" id="newsEditorialGrid"></div>
+    </section>
+  </main>
+
+  <footer class="global-footer" id="globalFooter"></footer>
+  <div class="cart-drawer" id="cartDrawer" hidden></div>
+  <div class="exhibit-modal" id="exhibitModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+    <div class="exhibit-modal-backdrop" id="modalBackdrop"></div>
+    <div class="exhibit-modal-panel" id="modalPanel"></div>
+  </div>
+
+</body>
+
+</html>
